@@ -1,0 +1,3 @@
+cluster-kit/
+clust_setup_output.txt
+slurm-debs/*.deb
